@@ -129,7 +129,7 @@ def f3_5_ams_week():
     if (w.stw_kn < 1).sum() == 0 or w.shaft_power_kw.isna().sum() == 0:
         # pick the week with most anomalies
         a["wk"] = a.timestamp_utc.dt.to_period("W")
-        bad = a.groupby("wk").apply(lambda g: (g.stw_kn < 1).sum() + g.shaft_power_kw.isna().sum() + (g.me_foc_kg_h > 5000).sum())
+        bad = a.groupby("wk")[["stw_kn", "shaft_power_kw", "me_foc_kg_h"]].apply(lambda g: (g.stw_kn < 1).sum() + g.shaft_power_kw.isna().sum() + (g.me_foc_kg_h > 5000).sum())
         wk = bad.idxmax(); w = a[a.wk == wk]
     fig, axs = plt.subplots(3, 1, figsize=(6.2, 4.6), sharex=True)
     axs[0].plot(w.timestamp_utc, w.stw_kn, color=C["blue"], lw=0.8, label="STW"); axs[0].plot(w.timestamp_utc, w.sog_kn, color=C["grey"], lw=0.8, label="SOG")

@@ -149,6 +149,11 @@ def claim(voy="COR-031", wind_src="log", cur_min=-0.25, speed="sog", warr=(12.5,
     if cur_min is not None:
         gw = gw[gw.hc_current_kn >= cur_min]
     hrs = gw.steaming_hours.sum()
+    if len(gw) == 0:
+        # No good-weather days: the method cannot be applied (Exercise 7.6, voyage COR-029).
+        # Report that, rather than a time lost of zero.
+        return dict(D=round(D, 1), T=round(T, 1), gw_days=0, gw_hours=0.0, v_gw=None, f_gw=None,
+                    lost_h=None, lost_usd=None, over=None, save=None)
     if speed == "sog":
         vgw = gw.distance_og_nm.sum() / hrs
     elif speed == "stw":

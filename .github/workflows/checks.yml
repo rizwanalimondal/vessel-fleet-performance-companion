@@ -1,13 +1,29 @@
 name: checks
 on: [push, pull_request]
 jobs:
-  worked-examples:
+  reproduce:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.13"]
+    env:
+      MPLBACKEND: Agg
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: ${{ matrix.python-version }}
       - run: pip install -r requirements.txt
-      - run: python worked_examples.py
-      - run: python harmonise.py
+      - name: Worked examples
+        run: python worked_examples.py
+      - name: Harmonise the raw exports
+        run: python harmonise.py
+      - name: Every quoted value reproduces
+        run: |
+          for s in fig_ch1_2.py fig_ch3_4.py fig_ch5.py fig_ch6_8.py fig_ch10.py; do python $s; done
+          git diff --exit-code numbers.json
+      - name: The dataset rebuilds byte for byte
+        run: |
+          python tools/generate_dataset.py --out /tmp/rebuild
+          for f in $(find data truth -name '*.csv'); do cmp "$f" "/tmp/rebuild/$f"; done

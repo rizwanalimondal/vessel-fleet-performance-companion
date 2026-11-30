@@ -481,12 +481,12 @@
   "T": 501.3,
   "gw_days": 0,
   "gw_hours": 0.0,
-  "v_gw": NaN,
-  "f_gw": NaN,
-  "lost_h": 0.0,
-  "lost_usd": 0,
-  "over": 0,
-  "save": 0
+  "v_gw": null,
+  "f_gw": null,
+  "lost_h": null,
+  "lost_usd": null,
+  "over": null,
+  "save": null
  },
  "c7_alts": [
   [

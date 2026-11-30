@@ -2,6 +2,8 @@
 
 All vessels, IMO numbers and reports are fictional. Nothing here represents a real ship.
 Run:  python tools/generate_dataset.py      (seeded, so output is reproducible)
+      python tools/generate_dataset.py --seed 12345 --out ../private_fleet
+      (a different seed gives a different fleet with its own truth files, for assessed work)
 
 Public files go to data/. Answer-key files go to truth/. Instructors may prefer that these are not
 given to learners before their own analysis is complete.
@@ -19,6 +21,9 @@ DATA.mkdir(parents=True, exist_ok=True)
 TRUTH.mkdir(parents=True, exist_ok=True)
 
 SEED = 19030
+# The published files were written on Windows with CRLF line endings. Writing them explicitly
+# makes a rebuild byte-identical on every platform.
+EOL = "\r\n"
 RHO_AIR, RHO_SW, G = 1.225, 1025.0, 9.81
 KN = 0.514444
 START, END = pd.Timestamp("2023-01-01"), pd.Timestamp("2026-06-30")
@@ -209,7 +214,7 @@ def simulate(name, v, rng):
         voy_log_bias = rng.normal(0, 0.06)   # log fouling and calibration wander
         while remain > 0 and date <= END:
             # weather AR(1) with a winter uplift
-            winter = 1 + 0.25 * math.cos(2 * math.pi * (date.dayofyear - 15) / 365)
+            winter = 1 + 0.25 * math.cos(2 * math.pi * (date.day_of_year - 15) / 365)
             ws = 0.65 * ws + 0.35 * rng.gamma(4.0, 3.9) * winter
             wv = 0.55 * wv + 0.45 * max(0.3, 0.0045 * ws ** 2 + rng.gamma(2.0, 0.30))
             psi = float(rng.uniform(0, 180))
@@ -454,7 +459,7 @@ def raw_exports(df):
         "Voy": c.voyage_id, "Cond": c.condition.str[0], "Fwd": c.draft_fwd_m, "Aft": c.draft_aft_m, "Hrs": c.steaming_hours, "Dist OG": c.distance_og_nm, "Spd OG": c.speed_og_kn, "Spd TW": c.speed_tw_kn,
         "RPM": c.rpm, "SHP kW": c.shaft_power_kw, "ME VLSFO": c.me_foc_mt.where(c.me_fuel == "VLSFO", 0), "ME MGO": c.me_foc_mt.where(c.me_fuel == "MGO", 0),
         "AE t": c.ae_foc_mt, "Blr t": c.blr_foc_mt, "LCV": c.lcv_mj_kg, "BF": c.wind_bf_rep, "Wave m": c.wave_m_rep, "ROB": c.rob_mt, "Remarks": c.remarks})
-    a.to_csv(out / "cormorant_vessel_portal.csv", index=False)
+    a.to_csv(out / "cormorant_vessel_portal.csv", index=False, lineterminator=EOL)
     p = df[df.vessel == "Petrel"].copy()
     off = p.voyage_id.map(lambda x: (int(x[-3:]) % 7) - 3)  # ship's clock offset from UTC, per voyage
     local = p.report_utc + pd.to_timedelta(off, unit="h")
@@ -464,7 +469,7 @@ def raw_exports(df):
         "TE_AV": comma(p.draft_fwd_m, 2), "TE_AR": comma(p.draft_aft_m, 2), "HEURES": comma(p.steaming_hours, 2), "DIST_FOND_NM": comma(p.distance_og_nm, 1), "VIT_FOND": comma(p.speed_og_kn, 2), "VIT_EAU": comma(p.speed_tw_kn, 2),
         "RPM": comma(p.rpm, 1), "CONSO_PP_KG": (p.me_foc_mt * 1000).map(lambda v: "N/A" if pd.isna(v) else f"{v:.0f}"), "CARBURANT": p.me_fuel, "CONSO_AUX_KG": (p.ae_foc_mt * 1000).map(lambda v: f"{v:.0f}"), "CONSO_CHAUD_KG": (p.blr_foc_mt * 1000).map(lambda v: f"{v:.0f}"),
         "PCI": comma(p.lcv_mj_kg, 2), "VENT": p.wind_bf_rep.map(lambda v: f"BF {v}"), "HOULE_M": comma(p.wave_m_rep, 1), "ROB_T": comma(p.rob_mt, 1)})
-    b.to_csv(out / "petrel_fleet_office.csv", index=False, sep=";")
+    b.to_csv(out / "petrel_fleet_office.csv", index=False, sep=";", lineterminator=EOL)
     f = df[df.vessel == "Fulmar"]
     dash = lambda s, d, u="": s.map(lambda v: "-" if pd.isna(v) else f"{v:.{d}f}{u}")
     e = pd.DataFrame({
@@ -473,7 +478,7 @@ def raw_exports(df):
         "Revs": dash(f.rpm, 1), "Shaft power": dash(f.shaft_power_kw, 0, " kW"), "ME fuel": f.me_fuel + " " + dash(f.me_foc_mt, 2), "AE fuel": dash(f.ae_foc_mt, 2), "Boiler": dash(f.blr_foc_mt, 2), "LCV MJ/kg": dash(f.lcv_mj_kg, 2), "Wind": f.wind_bf_rep, "Sea m": dash(f.wave_m_rep, 1), "ROB": dash(f.rob_mt, 1), "Comments": f.remarks})
     with open(out / "fulmar_agent_report.csv", "w", encoding="utf-8", newline="") as h:
         h.write("FULMAR DAILY POSITION REPORT,,,\nExported by fleet office. All times UTC. Synthetic course data.,,,\n")
-        e.to_csv(h, index=False)
+        e.to_csv(h, index=False, lineterminator=EOL)
 
 
 def main():
@@ -490,27 +495,27 @@ def main():
     df, err = inject_errors(df, rng)
     truth = pd.DataFrame(all_truth)
 
-    df.drop(columns=["imo"]).to_csv(DATA / "noon_reports.csv", index=False, date_format="%Y-%m-%d %H:%M")
-    clean.drop(columns=["imo"]).to_csv(TRUTH / "noon_reports_clean.csv", index=False, date_format="%Y-%m-%d %H:%M")
-    err.to_csv(TRUTH / "injected_errors.csv", index=False)
-    truth[truth.row_kind == "day"].drop(columns=["row_kind", "note"], errors="ignore").to_csv(TRUTH / "truth_daily.csv", index=False)
+    df.drop(columns=["imo"]).to_csv(DATA / "noon_reports.csv", index=False, date_format="%Y-%m-%d %H:%M", lineterminator=EOL)
+    clean.drop(columns=["imo"]).to_csv(TRUTH / "noon_reports_clean.csv", index=False, date_format="%Y-%m-%d %H:%M", lineterminator=EOL)
+    err.to_csv(TRUTH / "injected_errors.csv", index=False, lineterminator=EOL)
+    truth[truth.row_kind == "day"].drop(columns=["row_kind", "note"], errors="ignore").to_csv(TRUTH / "truth_daily.csv", index=False, lineterminator=EOL)
 
     bk = pd.DataFrame(all_bunk)
-    bk.drop(columns=["_note", "_received"]).to_csv(DATA / "bunker_log.csv", index=False)
-    bk.to_csv(TRUTH / "bunker_log_truth.csv", index=False)
+    bk.drop(columns=["_note", "_received"]).to_csv(DATA / "bunker_log.csv", index=False, lineterminator=EOL)
+    bk.to_csv(TRUTH / "bunker_log_truth.csv", index=False, lineterminator=EOL)
 
     parts = []
     for name, v in VESSELS.items():
         parts.append(dict(vessel=name, imo_fictional=v["imo"], ship_type=v["type"], dwt=v["dwt"], gt=v["gt"], teu=v["teu"], lbp_m=v["lbp"], beam_m=v["b"],
                           design_draft_m=v["td"], ballast_draft_m=v["tb"], l_bwl_m=v["l_bwl"], mcr_kw=v["mcr"], rpm_at_mcr=v["rpm_mcr"], propeller_pitch_m=v["pitch"],
                           transverse_area_laden_m2=v["a_t_laden"], transverse_area_ballast_m2=v["a_t_ballast"], propulsive_eff=v["eta_d"], shaft_power_meter="yes" if v["has_power"] else "no"))
-    pd.DataFrame(parts).to_csv(DATA / "vessel_particulars.csv", index=False)
+    pd.DataFrame(parts).to_csv(DATA / "vessel_particulars.csv", index=False, lineterminator=EOL)
 
     hy = []
     for name, v in VESSELS.items():
         for tt in np.arange(v["tb"] - 2.0, v["td"] + 2.01, 0.5):
             hy.append(dict(vessel=name, mean_draft_m=round(float(tt), 2), displacement_t=round(float(displacement(v, tt)), 0)))
-    pd.DataFrame(hy).to_csv(DATA / "hydrostatics.csv", index=False)
+    pd.DataFrame(hy).to_csv(DATA / "hydrostatics.csv", index=False, lineterminator=EOL)
 
     ref = []
     for name, v in VESSELS.items():
@@ -519,13 +524,13 @@ def main():
             for s in np.arange(vc - 4.0, vc + 2.01, 1.0):
                 ref.append(dict(vessel=name, condition=cond, source=src, mean_draft_m=round(tt, 2), displacement_t=round(float(disp), 0), trim_m=tr,
                                 speed_kn=round(float(s), 1), power_kw=round(float(p_clean(v, s, disp, tr) * bias * (1 + rng.normal(0, 0.004))), 0)))
-    pd.DataFrame(ref).to_csv(DATA / "reference_curves.csv", index=False)
+    pd.DataFrame(ref).to_csv(DATA / "reference_curves.csv", index=False, lineterminator=EOL)
 
     shop = []
     for name, v in VESSELS.items():
         for l in (25, 50, 75, 85, 100):
             shop.append(dict(vessel=name, load_pct=l, power_kw=round(v["mcr"] * l / 100), rpm=round(v["rpm_mcr"] * (l / 100) ** (1 / 3), 1), sfoc_iso_g_kwh=round(float(sfoc_iso(v, l / 100)), 1)))
-    pd.DataFrame(shop).to_csv(DATA / "engine_shop_test.csv", index=False)
+    pd.DataFrame(shop).to_csv(DATA / "engine_shop_test.csv", index=False, lineterminator=EOL)
 
     mlog = []
     for name, ev in EVENTS.items():
@@ -533,15 +538,24 @@ def main():
             mlog.append(dict(vessel=name, event_date=d, event_type=k))
     mlog.append(dict(vessel="Petrel", event_date=HIDDEN["Petrel_log"][1], event_type="SPEED_LOG_RECALIBRATED"))
     mlog.append(dict(vessel="Fulmar", event_date=HIDDEN["Fulmar_sfoc"][1], event_type="ME_FUEL_SYSTEM_OVERHAUL"))
-    pd.DataFrame(mlog).sort_values(["vessel", "event_date"]).to_csv(DATA / "maintenance_log.csv", index=False)
+    pd.DataFrame(mlog).sort_values(["vessel", "event_date"]).to_csv(DATA / "maintenance_log.csv", index=False, lineterminator=EOL)
 
     raw_exports(df)
-    ams_file(df, truth, rng).to_csv(DATA / "ams_15min_cormorant.csv", index=False, date_format="%Y-%m-%d %H:%M")
+    ams_file(df, truth, rng).to_csv(DATA / "ams_15min_cormorant.csv", index=False, date_format="%Y-%m-%d %H:%M", lineterminator=EOL)
 
-    pd.DataFrame([dict(key=k, start=s, end=e) for k, (s, e) in HIDDEN.items()]).to_csv(TRUTH / "hidden_events.csv", index=False)
+    pd.DataFrame([dict(key=k, start=s, end=e) for k, (s, e) in HIDDEN.items()]).to_csv(TRUTH / "hidden_events.csv", index=False, lineterminator=EOL)
     print(df.groupby(["vessel", "report_type"]).size().unstack())
     print("errors", err.error_type.value_counts().to_dict())
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(description="Generate the synthetic fleet dataset.")
+    ap.add_argument("--seed", type=int, default=SEED, help=f"random seed (default {SEED}, the published dataset)")
+    ap.add_argument("--out", type=Path, default=ROOT, help="folder to receive data/ and truth/ (default: this repository)")
+    args = ap.parse_args()
+    SEED = args.seed
+    DATA, TRUTH = args.out / "data", args.out / "truth"
+    DATA.mkdir(parents=True, exist_ok=True)
+    TRUTH.mkdir(parents=True, exist_ok=True)
     main()

@@ -98,7 +98,7 @@ def save(fig, name):
 
 
 def load_numbers():
-    return json.loads(NUM_FILE.read_text()) if NUM_FILE.exists() else {}
+    return json.loads(NUM_FILE.read_text(encoding="utf-8")) if NUM_FILE.exists() else {}
 
 
 def put(key, value):
@@ -106,7 +106,8 @@ def put(key, value):
     if isinstance(value, (np.floating, np.integer)):
         value = value.item()
     d[key] = value
-    NUM_FILE.write_text(json.dumps(d, indent=1, default=str))
+    # allow_nan=False: a missing value must be written as null, never as NaN, which is not valid JSON
+    NUM_FILE.write_text(json.dumps(d, indent=1, default=str, allow_nan=False), encoding="utf-8", newline="\n")
 
 
 def noon():

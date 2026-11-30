@@ -22,7 +22,7 @@ The period runs from January 2023 to June 2026: noon reports in three source for
 
 ## Quick start
 
-Requires Python 3.10 or later.
+Requires Python 3.10 or later; a current release (3.12 or later) is recommended, since 3.10 reached end of life in October 2026. Tested with pandas 2.3 and pandas 3.1.
 
 ```
 pip install -r requirements.txt
@@ -41,9 +41,9 @@ python fig_ch1_2.py            # regenerates the Chapter 1-2 figures and quoted 
 | `common.py`, `vpa_helpers.py` | Shared loading and analysis functions |
 | `fig_ch1_2.py` to `fig_ch10.py` | Regenerate every figure in `figs/` and every value in `numbers.json` |
 | `worked_examples.py` | Recomputes the book's hand-worked examples and compares them with the printed values |
-| `tools/generate_dataset.py` | Rebuilds `data/` and `truth/` from a fixed seed (19030) |
+| `tools/generate_dataset.py` | Rebuilds `data/` and `truth/` from a fixed seed (19030), byte for byte on any platform. `--seed` and `--out` produce a different fleet for assessed work |
 
-**About `truth/`:** do your own analysis first, then open it. Instructors setting assessed work may prefer to withhold it from students until submissions are in.
+**About `truth/`:** do your own analysis first, then open it. Because the answers are public, instructors setting assessed work should generate a private fleet with their own seed, for example `python tools/generate_dataset.py --seed 4711 --out ../assessment_fleet`, and keep that seed and its `truth/` folder to themselves.
 
 ## Planted faults
 
