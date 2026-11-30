@@ -12,9 +12,9 @@ All ships, voyages and reports are fictitious. Nothing here describes a real shi
 
 | Ship | Type | Size | Data |
 | --- | --- | --- | --- |
-| Cormorant | Kamsarmax bulk carrier | 81,800 dwt | Noon reports, plus a 15-minute logger record |
-| Petrel | MR product tanker | 49,900 dwt | Noon reports (no shaft power meter) |
-| Fulmar | Container ship | 4,250 TEU | Noon reports |
+| MV Cormorant | Kamsarmax bulk carrier | 81,800 dwt | Noon reports, plus a 15-minute logger record |
+| MT Petrel | MR product tanker | 49,900 dwt | Noon reports (no shaft power meter) |
+| MV Fulmar | Container ship | 4,250 TEU | Noon reports |
 
 The period runs from January 2023 to June 2026: noon reports in three source formats, hindcast weather and current, bunker deliveries, maintenance and dry-docking records, hydrostatics, engine shop test data and reference speed-power curves.
 
