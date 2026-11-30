@@ -1,0 +1,802 @@
+{
+ "c1_S_m2": 11762,
+ "c1_friction_share_12": 69,
+ "c1_friction_share_16": 63,
+ "c1_n_laden": 3.2,
+ "c1_n_ballast": 3.19,
+ "c1_disp11": 68499,
+ "c1_p_scaled_12kn_11m": 4508,
+ "c1_p_laden_12kn": 5500,
+ "c1_clean_70rpm_kw": 9001,
+ "c2_petrel_rho": 0.51,
+ "c2_petrel_peak_month": "2025-01",
+ "c2_petrel_peak_kn": 0.48,
+ "c2_petrel_pre_bias": 0.03,
+ "c2_petrel_post_bias": 0.04,
+ "c2_petrel_typ_sd": 0.26,
+ "c2_wind_head_kw": 638,
+ "c2_wind_follow_kw": -151,
+ "c2_sens": [
+  {
+   "corrected": true,
+   "hmax": 1.0,
+   "slope": -2.645,
+   "n": 32,
+   "sd": 1.367
+  },
+  {
+   "corrected": true,
+   "hmax": 1.5,
+   "slope": -0.677,
+   "n": 134,
+   "sd": 1.711
+  },
+  {
+   "corrected": true,
+   "hmax": 2.0,
+   "slope": -1.039,
+   "n": 226,
+   "sd": 1.687
+  },
+  {
+   "corrected": true,
+   "hmax": 2.5,
+   "slope": -1.122,
+   "n": 287,
+   "sd": 1.949
+  },
+  {
+   "corrected": true,
+   "hmax": 3.0,
+   "slope": -1.22,
+   "n": 329,
+   "sd": 2.017
+  },
+  {
+   "corrected": true,
+   "hmax": 4.0,
+   "slope": -1.238,
+   "n": 353,
+   "sd": 2.183
+  },
+  {
+   "corrected": false,
+   "hmax": 1.0,
+   "slope": -3.039,
+   "n": 32,
+   "sd": 1.832
+  },
+  {
+   "corrected": false,
+   "hmax": 1.5,
+   "slope": -0.87,
+   "n": 134,
+   "sd": 2.508
+  },
+  {
+   "corrected": false,
+   "hmax": 2.0,
+   "slope": -0.983,
+   "n": 226,
+   "sd": 2.534
+  },
+  {
+   "corrected": false,
+   "hmax": 2.5,
+   "slope": -0.714,
+   "n": 287,
+   "sd": 3.008
+  },
+  {
+   "corrected": false,
+   "hmax": 3.0,
+   "slope": -0.977,
+   "n": 329,
+   "sd": 3.128
+  },
+  {
+   "corrected": false,
+   "hmax": 4.0,
+   "slope": -0.862,
+   "n": 353,
+   "sd": 3.346
+  }
+ ],
+ "c2_true_slope": -1.98,
+ "c1_lrm_clean_pct": 5.2,
+ "c1_lrm_foul_pct": 3.0,
+ "c3_funnel": [
+  {
+   "vessel": "Cormorant",
+   "all": 1284,
+   "noon": 976,
+   "qa": 935,
+   "ref": 657
+  },
+  {
+   "vessel": "Petrel",
+   "all": 1279,
+   "noon": 919,
+   "qa": 846,
+   "ref": 530
+  },
+  {
+   "vessel": "Fulmar",
+   "all": 1280,
+   "noon": 660,
+   "qa": 609,
+   "ref": 410
+  }
+ ],
+ "c3_total_rows": 3843,
+ "c3_total_flagged": 165,
+ "c3_flag_counts": {
+  "duplicate": 12,
+  "missing": 79,
+  "sog_vs_distance": 24,
+  "sog_stw_gap": 0,
+  "wave_range": 7,
+  "power_zero": 6,
+  "foc_range": 9,
+  "condition_vs_draft": 10,
+  "stuck_rpm": 9,
+  "wind_unit": 16
+ },
+ "c3_errors_total": 175,
+ "c3_errors_caught": 173,
+ "c3_false_flags": 1,
+ "c3_err_table": {
+  "power_zero": [
+   6,
+   6
+  ],
+  "hours_mismatch": [
+   7,
+   7
+  ],
+  "sog_stw_swap": [
+   7,
+   7
+  ],
+  "wave_decimal_slip": [
+   7,
+   7
+  ],
+  "stuck_sensor": [
+   8,
+   8
+  ],
+  "foc_decimal_slip": [
+   10,
+   10
+  ],
+  "distance_decimal_slip": [
+   10,
+   10
+  ],
+  "condition_mistagged": [
+   10,
+   10
+  ],
+  "duplicate_report": [
+   12,
+   12
+  ],
+  "wind_unit_ms": [
+   18,
+   16
+  ],
+  "missing_value": [
+   80,
+   80
+  ]
+ },
+ "c3_rob_gaps": [
+  {
+   "vessel": "Cormorant",
+   "date": "2023-05-18",
+   "gap_t": 23.4
+  },
+  {
+   "vessel": "Cormorant",
+   "date": "2024-11-20",
+   "gap_t": 28.5
+  },
+  {
+   "vessel": "Cormorant",
+   "date": "2025-02-20",
+   "gap_t": 41.9
+  },
+  {
+   "vessel": "Cormorant",
+   "date": "2025-10-23",
+   "gap_t": 25.7
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2023-04-24",
+   "gap_t": 19.3
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2024-01-03",
+   "gap_t": 21.5
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2024-02-20",
+   "gap_t": 21.3
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2025-10-28",
+   "gap_t": 21.1
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2026-01-24",
+   "gap_t": 21.0
+  },
+  {
+   "vessel": "Petrel",
+   "date": "2026-02-18",
+   "gap_t": 19.0
+  },
+  {
+   "vessel": "Fulmar",
+   "date": "2023-01-21",
+   "gap_t": 51.0
+  },
+  {
+   "vessel": "Fulmar",
+   "date": "2025-07-04",
+   "gap_t": 15.7
+  }
+ ],
+ "c3_ams_rows": 7008,
+ "c3_ams_stw0": 20,
+ "c3_ams_power_nan": 40,
+ "c3_ams_foc_spike": 12,
+ "c3_ams_week": "2025-10-06",
+ "c4_ams_steps": [
+  [
+   "Logged 15-minute records",
+   7008
+  ],
+  [
+   "Valid signals (no dropout, gap or spike)",
+   6936
+  ],
+  [
+   "Steady (speed, RPM, rudder)",
+   6518
+  ],
+  [
+   "True wind 0 to 7.9 m/s",
+   3670
+  ],
+  [
+   "Deep water, sea above 2 \u00b0C",
+   3670
+  ],
+  [
+   "Outlier screen",
+   3646
+  ]
+ ],
+ "c4_ams_n": 3646,
+ "c4_ams_mean": -1.71,
+ "c4_ams_sd": 1.42,
+ "c4_ams_rho1": 0.762,
+ "c4_ams_neff": 493,
+ "c4_ams_boot_ci": [
+  -1.97,
+  -1.38
+ ],
+ "c4_ams_truth_mean": -0.95,
+ "c4_ams_acf24": 0.03,
+ "c4_indicators": {
+  "clean_2024": {
+   "before": -4.26,
+   "after": -2.11,
+   "diff": 2.15,
+   "ci": [
+    1.41,
+    2.8
+   ],
+   "n_before": 32,
+   "n_after": 52,
+   "true_diff": 1.74
+  },
+  "idle": {
+   "before": -2.6,
+   "after": -4.68,
+   "diff": -2.08,
+   "ci": [
+    -2.99,
+    -1.19
+   ],
+   "n_before": 38,
+   "n_after": 49,
+   "true_diff": -2.13
+  },
+  "drydock_2025": {
+   "before": -5.04,
+   "after": -1.37,
+   "diff": 3.67,
+   "ci": [
+    2.89,
+    4.34
+   ],
+   "n_before": 66,
+   "n_after": 57,
+   "true_diff": 4.24
+  },
+  "in_service_2024": {
+   "ref": -1.79,
+   "eval": -2.68,
+   "diff": -0.88
+  }
+ },
+ "c5_r2_n": 659,
+ "c5_petrel": {
+  "v_log": {
+   "n_exp": 3.05,
+   "trend": -0.105,
+   "trend_ci": [
+    -0.15,
+    -0.061
+   ],
+   "polish": -0.02,
+   "polish_ci": [
+    -1.14,
+    1.1
+   ],
+   "clean": 1.4,
+   "clean_ci": [
+    0.42,
+    2.38
+   ],
+   "resid_sd": 1.95,
+   "n": 679,
+   "r2": 0.881
+  },
+  "v_cur": {
+   "n_exp": 3.21,
+   "trend": -0.153,
+   "trend_ci": [
+    -0.194,
+    -0.111
+   ],
+   "polish": 0.95,
+   "polish_ci": [
+    -0.22,
+    2.12
+   ],
+   "clean": 1.8,
+   "clean_ci": [
+    0.72,
+    2.89
+   ],
+   "resid_sd": 2.4,
+   "n": 679,
+   "r2": 0.831
+  }
+ },
+ "c5_petrel_true_polish": 0.76,
+ "c5_petrel_true_clean": 1.8,
+ "c5_petrel_n": 679,
+ "c5_oot_train_sd": 2.33,
+ "c5_oot_predock_res": -2.2,
+ "c5_oot_predock_true": -3.2,
+ "c5_sfoc_base_mu": 1.63,
+ "c5_sfoc_base_sd": 1.32,
+ "c5_sfoc_k": 0.66,
+ "c5_sfoc_h": 6.59,
+ "c5_sfoc_extra_t": 116,
+ "c5_sfoc_peak_dev": 7.7,
+ "c5_sfoc_extra_after_alarm_t": 111,
+ "c5_sfoc_load_median": 34,
+ "c5_r2_fuel_on_v": 0.533,
+ "c5_r2_v_on_fuel": 0.806,
+ "c5_n_fuel_on_v": 1.68,
+ "c5_n_v_on_fuel": 3.2,
+ "c5_oot_n_exp": 3.52,
+ "c5_oot_postdock_res": 1.4,
+ "c5_oot_postdock_true": 0.7,
+ "c5_sfoc_alarm_fixed": "2024-05-19",
+ "c5_sfoc_alarm_roll": "2025-08-10",
+ "c5_sfoc_ageing_pct_yr": 0.43,
+ "c5_sfoc_days_alarm_to_fix": 101,
+ "c5_sfoc_h2": 11.3,
+ "c5_sfoc_h2_sigma": 8.5,
+ "c6_idle_pinc_pct": 7.0,
+ "c6_idle_excess_t": 173,
+ "c6_idle_excess_usd": 104000.0,
+ "c6_idle_days": 127,
+ "c6_idle_sea_days": 105.6,
+ "c6_idle_perday": 1.64,
+ "c6_speed": [
+  {
+   "price": 560,
+   "scope": 0.0,
+   "v_opt": 10.35,
+   "days": 23.0,
+   "fuel_t": 371,
+   "cost": 575064
+  },
+  {
+   "price": 560,
+   "scope": 0.5,
+   "v_opt": 9.73,
+   "days": 24.4,
+   "fuel_t": 333,
+   "cost": 622867
+  },
+  {
+   "price": 800,
+   "scope": 0.0,
+   "v_opt": 9.34,
+   "days": 25.4,
+   "fuel_t": 312,
+   "cost": 656358
+  },
+  {
+   "price": 800,
+   "scope": 0.5,
+   "v_opt": 8.94,
+   "days": 26.6,
+   "fuel_t": 291,
+   "cost": 697369
+  }
+ ],
+ "c7_bf_exact": 69,
+ "c7_bf_within1": 100,
+ "c7_claim": {
+  "D": 10924.0,
+  "T": 947.2,
+  "gw_days": 11,
+  "gw_hours": 264.0,
+  "v_gw": 11.74,
+  "f_gw": 26.45,
+  "lost_h": 19.9,
+  "lost_usd": 12010,
+  "over": 0,
+  "save": 0
+ },
+ "c7_claim_prev": {
+  "D": 10322.3,
+  "T": 873.2,
+  "gw_days": 15,
+  "gw_hours": 359.0,
+  "v_gw": 12.14,
+  "f_gw": 26.35,
+  "lost_h": 0.0,
+  "lost_usd": 0,
+  "over": 0,
+  "save": 0
+ },
+ "c7_claim_winter": {
+  "D": 5451.1,
+  "T": 501.3,
+  "gw_days": 0,
+  "gw_hours": 0.0,
+  "v_gw": NaN,
+  "f_gw": NaN,
+  "lost_h": 0.0,
+  "lost_usd": 0,
+  "over": 0,
+  "save": 0
+ },
+ "c7_alts": [
+  [
+   "Base case: deck logs, SOG; currents more adverse than \u22120.25 kn excluded",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 11,
+    "gw_hours": 264.0,
+    "v_gw": 11.74,
+    "f_gw": 26.45,
+    "lost_h": 19.9,
+    "lost_usd": 12010,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "Hindcast wind and waves in place of deck logs",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 4,
+    "gw_hours": 95.0,
+    "v_gw": 11.82,
+    "f_gw": 26.22,
+    "lost_h": 13.5,
+    "lost_usd": 8177,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "No current criterion",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 14,
+    "gw_hours": 336.0,
+    "v_gw": 11.62,
+    "f_gw": 26.36,
+    "lost_h": 29.4,
+    "lost_usd": 17771,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "Any adverse current excluded",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 6,
+    "gw_hours": 144.0,
+    "v_gw": 11.92,
+    "f_gw": 26.34,
+    "lost_h": 5.7,
+    "lost_usd": 3459,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "All current removed (SOG minus hindcast current)",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 11,
+    "gw_hours": 264.0,
+    "v_gw": 11.68,
+    "f_gw": 26.45,
+    "lost_h": 24.8,
+    "lost_usd": 14980,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "Speed through water from the log",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 11,
+    "gw_hours": 264.0,
+    "v_gw": 11.64,
+    "f_gw": 26.45,
+    "lost_h": 28.0,
+    "lost_usd": 16922,
+    "over": 0,
+    "save": 0
+   }
+  ],
+  [
+   "First two sea days excluded",
+   {
+    "D": 10924.0,
+    "T": 947.2,
+    "gw_days": 10,
+    "gw_hours": 240.0,
+    "v_gw": 11.73,
+    "f_gw": 26.45,
+    "lost_h": 20.6,
+    "lost_usd": 12440,
+    "over": 0,
+    "save": 0
+   }
+  ]
+ ],
+ "c8_cii": [
+  {
+   "vessel": "Cormorant",
+   "year": 2023,
+   "fuel_t": 8342.13,
+   "co2_t": 26319.114,
+   "distance_nm": 83726.5,
+   "aer": 3.843,
+   "required": 3.965,
+   "ratio": 0.969,
+   "rating": "C"
+  },
+  {
+   "vessel": "Cormorant",
+   "year": 2024,
+   "fuel_t": 8293.72,
+   "co2_t": 26160.177,
+   "distance_nm": 80175.4,
+   "aer": 3.989,
+   "required": 3.881,
+   "ratio": 1.028,
+   "rating": "C"
+  },
+  {
+   "vessel": "Cormorant",
+   "year": 2025,
+   "fuel_t": 7749.88,
+   "co2_t": 24445.868,
+   "distance_nm": 76493.8,
+   "aer": 3.907,
+   "required": 3.798,
+   "ratio": 1.029,
+   "rating": "C"
+  },
+  {
+   "vessel": "Fulmar",
+   "year": 2023,
+   "fuel_t": 13569.6,
+   "co2_t": 42857.937,
+   "distance_nm": 87035.3,
+   "aer": 9.415,
+   "required": 9.288,
+   "ratio": 1.014,
+   "rating": "C"
+  },
+  {
+   "vessel": "Fulmar",
+   "year": 2024,
+   "fuel_t": 13369.07,
+   "co2_t": 42219.573,
+   "distance_nm": 86092.7,
+   "aer": 9.377,
+   "required": 9.092,
+   "ratio": 1.031,
+   "rating": "C"
+  },
+  {
+   "vessel": "Fulmar",
+   "year": 2025,
+   "fuel_t": 14553.28,
+   "co2_t": 45955.811,
+   "distance_nm": 90949.7,
+   "aer": 9.661,
+   "required": 8.897,
+   "ratio": 1.086,
+   "rating": "D"
+  },
+  {
+   "vessel": "Petrel",
+   "year": 2023,
+   "fuel_t": 6732.36,
+   "co2_t": 21271.323,
+   "distance_nm": 74523.6,
+   "aer": 5.72,
+   "required": 6.789,
+   "ratio": 0.843,
+   "rating": "B"
+  },
+  {
+   "vessel": "Petrel",
+   "year": 2024,
+   "fuel_t": 7279.67,
+   "co2_t": 22998.463,
+   "distance_nm": 78417.4,
+   "aer": 5.877,
+   "required": 6.646,
+   "ratio": 0.884,
+   "rating": "B"
+  },
+  {
+   "vessel": "Petrel",
+   "year": 2025,
+   "fuel_t": 7297.54,
+   "co2_t": 23045.386,
+   "distance_nm": 77594.7,
+   "aer": 5.952,
+   "required": 6.503,
+   "ratio": 0.915,
+   "rating": "B"
+  }
+ ],
+ "c8_cii_proj": [
+  {
+   "year": 2023,
+   "required": 3.965,
+   "ratio": 0.985,
+   "rating": "C"
+  },
+  {
+   "year": 2024,
+   "required": 3.881,
+   "ratio": 1.007,
+   "rating": "C"
+  },
+  {
+   "year": 2025,
+   "required": 3.798,
+   "ratio": 1.029,
+   "rating": "C"
+  },
+  {
+   "year": 2026,
+   "required": 3.714,
+   "ratio": 1.052,
+   "rating": "C"
+  },
+  {
+   "year": 2027,
+   "required": 3.605,
+   "ratio": 1.084,
+   "rating": "D"
+  },
+  {
+   "year": 2028,
+   "required": 3.495,
+   "ratio": 1.118,
+   "rating": "D"
+  },
+  {
+   "year": 2029,
+   "required": 3.386,
+   "ratio": 1.154,
+   "rating": "D"
+  },
+  {
+   "year": 2030,
+   "required": 3.276,
+   "ratio": 1.192,
+   "rating": "E"
+  }
+ ],
+ "c8_cii_cut_2030": 11.1,
+ "c8_three": [
+  {
+   "vessel": "Cormorant",
+   "co2_scope_t": 5023,
+   "ets_2025_eur": 281292,
+   "ets_100_eur": 401845,
+   "ghgie": 91.46,
+   "cb_t": -139,
+   "fueleu_pen_eur": 89173
+  },
+  {
+   "vessel": "Fulmar",
+   "co2_scope_t": 12565,
+   "ets_2025_eur": 703658,
+   "ets_100_eur": 1005226,
+   "ghgie": 91.23,
+   "cb_t": -312,
+   "fueleu_pen_eur": 200417
+  },
+  {
+   "vessel": "Petrel",
+   "co2_scope_t": 8744,
+   "ets_2025_eur": 489686,
+   "ets_100_eur": 699551,
+   "ghgie": 91.44,
+   "cb_t": -240,
+   "fueleu_pen_eur": 153438
+  }
+ ],
+ "c8_eexi_vmax_100": 13.22,
+ "c8_eexi_vmax_110": 12.83,
+ "c5_ml": {
+  "r_ols": {
+   "corr": 0.81,
+   "rmse": 1.0,
+   "sd_daily": 2.17
+  },
+  "r_gbm": {
+   "corr": 0.51,
+   "rmse": 1.68,
+   "sd_daily": 2.8
+  },
+  "r_leak": {
+   "corr": 0.12,
+   "rmse": 1.28,
+   "sd_daily": 1.38
+  },
+  "leak_test_r2": 0.863,
+  "leak_test_rmse": 1.93,
+  "gbm_train_rmse": 1.54,
+  "ols_train_rmse": 2.33
+ }
+}

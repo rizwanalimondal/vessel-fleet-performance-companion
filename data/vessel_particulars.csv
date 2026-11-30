@@ -1,0 +1,4 @@
+vessel,imo_fictional,ship_type,dwt,gt,teu,lbp_m,beam_m,design_draft_m,ballast_draft_m,l_bwl_m,mcr_kw,rpm_at_mcr,propeller_pitch_m,transverse_area_laden_m2,transverse_area_ballast_m2,propulsive_eff,shaft_power_meter
+Cormorant,9900011,Bulk carrier,81800,43200,,225.0,32.26,14.43,7.6,70.0,11500,98.0,5.95,560,880,0.7,yes
+Petrel,9900022,Oil tanker,49900,29800,,176.0,32.2,13.3,7.2,60.0,8700,107.0,5.25,520,780,0.7,no
+Fulmar,9900033,Container ship,52300,41000,4250.0,247.0,32.25,12.5,9.6,85.0,36000,104.0,7.7,1050,1100,0.68,yes

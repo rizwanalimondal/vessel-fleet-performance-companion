@@ -1,0 +1,4 @@
+# Keep data files byte-for-byte as published
+*.csv -text
+*.json -text
+*.png binary

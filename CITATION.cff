@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Vessel and Fleet Performance: Companion Dataset and Code"
+type: dataset
+authors:
+  - family-names: Mondal
+    given-names: Rizwan Ali
+    email: rizwanalimondal@gmail.com
+    orcid: "https://orcid.org/0009-0007-1510-8267"
+version: 1.0.0
+date-released: 2026-11-30
+# doi: 10.5281/zenodo.0000000
+repository-code: "https://github.com/rizwanalimondal/vessel-fleet-performance-companion"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  A synthetic three-ship fleet (Kamsarmax bulk carrier, MR product tanker,
+  4,250 TEU container ship), January 2023 to June 2026, with noon reports in
+  three source formats, high-frequency logger data, bunker and maintenance
+  records, and published ground truth for hull condition, sensor bias and
+  planted reporting errors. Python scripts reproduce every figure and quoted
+  value of the companion book and check its worked examples.
+keywords:
+  - vessel performance
+  - ship performance monitoring
+  - hull fouling
+  - ISO 19030
+  - noon reports
+  - synthetic data
+  - maritime decarbonisation
+  - teaching
