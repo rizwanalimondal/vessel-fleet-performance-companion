@@ -1,0 +1,25 @@
+{
+  "title": "Vessel and Fleet Performance: Companion Dataset and Code",
+  "upload_type": "dataset",
+  "description": "<p>A synthetic three-ship fleet (Kamsarmax bulk carrier, MR product tanker, 4,250 TEU container ship), January 2023 to June 2026, with noon reports in three source formats, a high-frequency logger record, bunker and maintenance records, and published ground truth for hull condition, sensor bias and planted reporting errors. Python scripts reproduce every figure and quoted value of the companion book, <em>Vessel and Fleet Performance Analytics and Management: Hull and Propeller Monitoring, Performance Claims and Carbon Compliance in Practice</em> (Rizwan Ali Mondal, forthcoming), and check its worked examples.</p><p>All ships, voyages and reports are fictitious. Data, figures and numbers.json are licensed CC BY 4.0; the Python code is licensed MIT (see LICENSE).</p>",
+  "creators": [
+    {
+      "name": "Mondal, Rizwan Ali",
+      "orcid": "0009-0007-1510-8267"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "vessel performance",
+    "ship performance monitoring",
+    "hull fouling",
+    "ISO 19030",
+    "noon reports",
+    "synthetic data",
+    "maritime decarbonisation",
+    "teaching"
+  ],
+  "version": "1.0.1",
+  "language": "eng"
+}
