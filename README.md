@@ -1,5 +1,7 @@
 # Vessel and Fleet Performance: Companion Dataset and Code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24667107.svg)](https://doi.org/10.5281/zenodo.24667107)
+
 A synthetic three-ship fleet with known ground truth, and Python scripts for learning and testing vessel performance analysis: speed-power modelling, environmental correction, speed-log bias, noon-report data quality, ISO 19030 indicators, statistical models, hull-cleaning decisions, time-charter performance claims and carbon-regulation calculations.
 
 Because the data are synthetic, the true hull condition, sensor biases and planted reporting errors are published in `truth/`. You can check any method against the right answer, which real operational data never allow.
@@ -51,7 +53,9 @@ The noon reports contain the kinds of error found in real fleets, including miss
 
 If you use this material, please cite it. GitHub's "Cite this repository" button gives the reference in APA and BibTeX formats, taken from `CITATION.cff`.
 
-> Mondal, R. A. (2026). *Vessel and Fleet Performance: Companion Dataset and Code* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/DOI-TO-BE-ADDED
+> Mondal, R. A. (2026). *Vessel and Fleet Performance: Companion Dataset and Code* [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24667107
+
+This DOI always points to the latest version. To cite a specific version, use the version DOI shown on the Zenodo page (v1.0.1 is https://doi.org/10.5281/zenodo.24667108).
 
 ## Licences
 

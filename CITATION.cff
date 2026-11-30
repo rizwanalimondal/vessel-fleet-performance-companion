@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-1510-8267"
 version: 1.0.1
 date-released: 2026-11-30
-# doi: 10.5281/zenodo.0000000
+doi: 10.5281/zenodo.24667107
 repository-code: "https://github.com/rizwanalimondal/vessel-fleet-performance-companion"
 license:
   - MIT
