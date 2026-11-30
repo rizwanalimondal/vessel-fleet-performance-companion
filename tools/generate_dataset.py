@@ -39,7 +39,7 @@ VESSELS = {
         load_mean=0.58, cx=0.85, foc_bias=0.004, log_bias=0.05,
     ),
     "Fulmar": dict(
-        imo="9900033", type="Container ship", dwt=52300, gt=41000, teu=4250, lbp=247.0, b=32.25, td=12.50,
+        imo="9900034", type="Container ship", dwt=52300, gt=41000, teu=4250, lbp=247.0, b=32.25, td=12.50,
         tb=9.60, cb=0.62, l_bwl=85.0, mcr=36000, rpm_mcr=104.0, pitch=7.70, n=3.40, laden_kw=22000, laden_kn=20.5,
         ballast_kn=21.2, ballast_kw=20500, a_t_laden=1050, a_t_ballast=1100, eta_d=0.68, s_min=163.0, s_in=1.012,
         ae_sea=8.0, ae_port=6.0, blr_port=1.2, f0=1.022, growth=0.00012, idle=0.00012, has_power=True,

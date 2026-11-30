@@ -8,7 +8,7 @@ This is the companion material to *Vessel and Fleet Performance Analytics and Ma
 
 ## The fleet
 
-All ships, IMO numbers, voyages and reports are fictitious. Nothing here describes a real ship or company.
+All ships, voyages and reports are fictitious. Nothing here describes a real ship or company. The IMO numbers are deliberately given invalid check digits so they cannot match a real vessel.
 
 | Ship | Type | Size | Data |
 | --- | --- | --- | --- |
