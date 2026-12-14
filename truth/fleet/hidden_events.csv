@@ -1,0 +1,7 @@
+vessel,event,start,end
+Gannet,torque_zero,2024-08-10,2025-01-20
+Skua,idle,2024-05-21,2024-06-03
+Kittiwake,log_fault,2025-03-04,2025-04-18
+Albatross,propeller_damage,2024-11-07,2025-04-19
+Puffin,sfoc,2024-06-10,2024-09-25
+Razorbill,uw_clean,2025-11-19,2025-11-19

@@ -82,7 +82,7 @@ def f6_4_speed():
     fig, ax = plt.subplots(figsize=(5.8, 3.3))
     res = []
     for price, scope, col, ls in ((560, 0.0, C["blue"], "-"), (560, 0.5, C["blue"], "--"), (800, 0.0, C["orange"], "-"), (800, 0.5, C["orange"], "--")):
-        carbon = 3.151 * 80 * EUR_USD * scope
+        carbon = 3.114 * 80 * EUR_USD * scope
         cost = days * tce + fuel * (price + carbon)
         i = np.argmin(cost)
         ax.plot(v, cost / 1000, color=col, ls=ls, label=f"\\${price}/t, EU scope {scope:.0%}")
@@ -260,7 +260,7 @@ def f7_4_margins():
 
 # ---------------------------------------------------------------- Chapter 8
 def f8_1_cii():
-    t = h.cii_table(clean())
+    t = h.cii_table(h.totals_noon())
     t = t[t.year <= 2025]
     put("c8_cii", t.round(3).to_dict(orient="records"))
     p = h.CII_PARAMS["Bulk carrier"]; dwt = par.at["Cormorant", "dwt"]
@@ -293,7 +293,7 @@ def f8_1_cii():
 
 def f8_2_fueleu():
     years = [2025, 2030, 2035, 2040, 2045, 2050, 2051]
-    lim = [89.34, 85.69, 77.94, 62.90, 34.64, 18.23, 18.23]
+    lim = [91.16 * (1 - r) for r in (0.02, 0.06, 0.145, 0.31, 0.62, 0.80, 0.80)]   # Regulation (EU) 2023/1805, Art. 4(2)
     fig, ax = plt.subplots(figsize=(5.8, 3.2))
     ax.step(years, lim, where="post", color=C["blue"], label="FuelEU limit")
     ax.axhline(91.16, color=C["grey"], ls=":", lw=0.8); ax.text(2025.2, 93.2, "reference 91.16", fontsize=7, va="bottom")
@@ -306,11 +306,11 @@ def f8_2_fueleu():
 
 WTW = {"VLSFO": 91.6, "MGO": 90.8}
 LCV = {"VLSFO": 41.0, "MGO": 42.7}
-CFX = {"VLSFO": 3.151, "MGO": 3.206}
+CFX = {"VLSFO": 3.114, "MGO": 3.206}
 
 
 def f8_3_three_ships_2025():
-    n = clean()
+    n = h.totals_noon()
     n = n[n.report_utc.dt.year == 2025]
     rows = []
     for v, g in n.groupby("vessel"):
@@ -319,7 +319,7 @@ def f8_3_three_ships_2025():
         co2 = (fuel_me * g.me_fuel.map(CFX) + fuel_ae * g.ae_fuel.map(CFX)).sum()
         e_mj = ((fuel_me * g.me_fuel.map(LCV) + fuel_ae * g.ae_fuel.map(LCV)) * 1000).sum()
         ghg = (((fuel_me * g.me_fuel.map(LCV) * g.me_fuel.map(WTW)) + (fuel_ae * g.ae_fuel.map(LCV) * g.ae_fuel.map(WTW))) * 1000).sum() / e_mj
-        cb = (89.34 - ghg) * e_mj
+        cb = (91.16 * 0.98 - ghg) * e_mj   # 2025 to 2029 target, 89.3368
         pen = abs(min(cb, 0)) / (ghg * 41000) * 2400
         rows.append(dict(vessel=v, co2_scope_t=round(co2), ets_2025_eur=round(co2 * 0.7 * 80), ets_100_eur=round(co2 * 80),
                          ghgie=round(ghg, 2), cb_t=round(cb / 1e6), fueleu_pen_eur=round(pen)))

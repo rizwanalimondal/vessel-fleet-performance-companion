@@ -1,0 +1,37 @@
+port,lat,lon,eu_eea,emission_control_area
+Rotterdam,51.95,4.05,True,True
+Antwerp,51.27,4.3,True,True
+Hamburg,53.54,9.97,True,True
+Bremerhaven,53.56,8.55,True,True
+Gdansk,54.4,18.67,True,True
+Gothenburg,57.69,11.88,True,True
+Aarhus,56.15,10.22,True,True
+Felixstowe,51.95,1.32,False,True
+Immingham,53.63,-0.19,False,True
+Le Havre,49.48,0.12,True,True
+Bilbao,43.36,-3.05,True,False
+Leixoes,41.18,-8.7,True,False
+Algeciras,36.13,-5.43,True,False
+Piraeus,37.94,23.62,True,False
+Port Said,31.26,32.31,False,False
+Jebel Ali,25.01,55.06,False,False
+Fujairah,25.13,56.36,False,False
+Ras Tanura,26.64,50.16,False,False
+Sikka,22.43,69.83,False,False
+Nhava Sheva,18.95,72.95,False,False
+Colombo,6.95,79.84,False,False
+Singapore,1.26,103.82,False,False
+Kaohsiung,22.6,120.27,False,False
+Qingdao,36.07,120.32,False,False
+Tianjin,38.98,117.75,False,False
+Port Hedland,-20.31,118.58,False,False
+Newcastle AU,-32.92,151.78,False,False
+Santos,-24.0,-46.3,False,False
+Tubarao,-20.29,-40.24,False,False
+Kamsar,10.65,-14.62,False,False
+Richards Bay,-28.8,32.08,False,False
+Houston,29.73,-95.0,False,True
+Corpus Christi,27.81,-97.39,False,True
+New Orleans,29.95,-90.06,False,True
+Primorsk,60.35,28.68,False,True
+Lagos,6.43,3.39,False,False

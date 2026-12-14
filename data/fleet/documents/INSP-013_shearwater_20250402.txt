@@ -1,0 +1,22 @@
+DRY-DOCK HULL CONDITION SURVEY INSP-013
+
+Vessel: MV Shearwater   IMO 9900046
+Location: Qingdao   Date: 02 April 2025
+Contractor: Synthetic Diving Services (course data)
+Surveyed in dry dock before blasting, by the coating manufacturer's representative.
+Visibility on the day was good, about 6 m.
+
+Vertical sides: medium macrofouling, multiple patches, green weed and small barnacles, estimated 27 per cent coverage.
+Boot-top: heavy macrofouling, large patches, barnacles, estimated 90 per cent coverage.
+Flat bottom: medium macrofouling, multiple patches, tubeworms, estimated 19 per cent coverage.
+Bilge keels and turn of bilge: heavy macrofouling, large patches, weed, estimated 52 per cent coverage.
+Rudder: heavy macrofouling, large patches, weed, estimated 92 per cent coverage.
+Propeller: heavy macrofouling, large patches, weed, estimated 56 per cent coverage. Surface roughness Rubert B.
+Sea chest gratings: heavy macrofouling, large patches, tubeworms, estimated 95 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Hull blasted and recoated after the survey.
+
+Signed for the contractor

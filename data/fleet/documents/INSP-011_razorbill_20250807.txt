@@ -1,0 +1,22 @@
+UNDERWATER INSPECTION REPORT INSP-011
+
+Vessel: MV Razorbill   IMO 9900127
+Location: Kamsar   Date: 07 August 2025
+Contractor: Synthetic Diving Services (course data)
+
+Visibility on the day was poor, under 2 m in places.
+
+Vertical sides: heavy macrofouling, large patches, green weed and small barnacles, estimated 89 per cent coverage.
+Boot-top: heavy macrofouling, large patches, barnacles and tubeworms, estimated 56 per cent coverage.
+Flat bottom: heavy macrofouling, large patches, tubeworms, estimated 91 per cent coverage.
+Bilge keels and turn of bilge: heavy macrofouling, large patches, barnacles, estimated 42 per cent coverage.
+Rudder: heavy macrofouling, large patches, green weed and small barnacles, estimated 61 per cent coverage.
+Propeller: heavy macrofouling, large patches, barnacles, estimated 71 per cent coverage. Surface roughness Rubert D.
+Sea chest gratings: heavy macrofouling, large patches, green weed and small barnacles, estimated 90 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Inspection only. No cleaning carried out.
+
+Signed for the contractor

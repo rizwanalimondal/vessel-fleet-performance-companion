@@ -1,0 +1,22 @@
+UNDERWATER INSPECTION REPORT INSP-012
+
+Vessel: MV Shearwater   IMO 9900046
+Location: Qingdao   Date: 19 March 2024
+Contractor: Synthetic Diving Services (course data)
+
+Visibility on the day was poor, under 2 m in places.
+
+Vertical sides: medium macrofouling, multiple patches, green weed and small barnacles, estimated 17 per cent coverage.
+Boot-top: heavy macrofouling, large patches, barnacles, estimated 51 per cent coverage.
+Flat bottom: medium macrofouling, multiple patches, weed, estimated 21 per cent coverage.
+Bilge keels and turn of bilge: heavy macrofouling, large patches, barnacles, estimated 74 per cent coverage.
+Rudder: heavy macrofouling, large patches, weed, estimated 43 per cent coverage.
+Propeller: medium macrofouling, multiple patches, tubeworms, estimated 23 per cent coverage. Surface roughness Rubert D.
+Sea chest gratings: heavy macrofouling, large patches, tubeworms, estimated 45 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+The hull was cleaned after the inspection, with capture of removed material. Propeller polished.
+
+Signed for the contractor

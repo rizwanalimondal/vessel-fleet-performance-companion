@@ -1,0 +1,22 @@
+UNDERWATER INSPECTION REPORT INSP-006
+
+Vessel: MV Guillemot   IMO 9900115
+Location: Leixoes   Date: 03 April 2024
+Contractor: Synthetic Diving Services (course data)
+
+Visibility on the day was moderate, 3 to 4 m.
+
+Vertical sides: medium macrofouling, multiple patches, barnacles, estimated 17 per cent coverage.
+Boot-top: light macrofouling, isolated patches, green weed and small barnacles, estimated 13 per cent coverage.
+Flat bottom: light macrofouling, isolated patches, weed, estimated 14 per cent coverage.
+Bilge keels and turn of bilge: medium macrofouling, multiple patches, barnacles, estimated 29 per cent coverage.
+Rudder: medium macrofouling, multiple patches, weed, estimated 19 per cent coverage.
+Propeller: light macrofouling, isolated patches, weed, estimated 4 per cent coverage. Surface roughness Rubert C.
+Sea chest gratings: medium macrofouling, multiple patches, green weed and small barnacles, estimated 17 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+The hull was cleaned after the inspection, with capture of removed material. Propeller polished.
+
+Signed for the contractor

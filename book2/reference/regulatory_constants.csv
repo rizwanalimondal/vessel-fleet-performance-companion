@@ -1,0 +1,21 @@
+name,value,unit,applies_from,applies_to,source
+cii_z_pct,5,percent,2023-01-01,2023-12-31,MEPC.338(76) Table 1
+cii_z_pct,7,percent,2024-01-01,2024-12-31,MEPC.338(76) Table 1
+cii_z_pct,9,percent,2025-01-01,2025-12-31,MEPC.338(76) Table 1
+cii_z_pct,11,percent,2026-01-01,2026-12-31,MEPC.338(76) Table 1
+eu_ets_surrender_share,0.40,fraction,2024-01-01,2024-12-31,Directive 2003/87/EC Art. 3gb
+eu_ets_surrender_share,0.70,fraction,2025-01-01,2025-12-31,Directive 2003/87/EC Art. 3gb
+eu_ets_surrender_share,1.00,fraction,2026-01-01,,Directive 2003/87/EC Art. 3gb
+cii_z_pct,13.625,percent,2027-01-01,2027-12-31,MEPC.338(76) Table 1 as amended by MEPC.400(83)
+cii_z_pct,16.25,percent,2028-01-01,2028-12-31,MEPC.338(76) Table 1 as amended by MEPC.400(83)
+cii_z_pct,18.875,percent,2029-01-01,2029-12-31,MEPC.338(76) Table 1 as amended by MEPC.400(83)
+cii_z_pct,21.5,percent,2030-01-01,2030-12-31,MEPC.338(76) Table 1 as amended by MEPC.400(83)
+fueleu_reference_gco2e_mj,91.16,gCO2e/MJ,2025-01-01,,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,2,percent,2025-01-01,2029-12-31,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,6,percent,2030-01-01,2034-12-31,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,14.5,percent,2035-01-01,2039-12-31,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,31,percent,2040-01-01,2044-12-31,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,62,percent,2045-01-01,2049-12-31,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_reduction_pct,80,percent,2050-01-01,,Regulation (EU) 2023/1805 Art. 4(2)
+fueleu_penalty_eur_per_t,2400,EUR per t VLSFO equivalent,2025-01-01,,Regulation (EU) 2023/1805 Annex IV Part B
+fueleu_vlsfo_mj_per_t,41000,MJ per t,2025-01-01,,Regulation (EU) 2023/1805 Annex IV Part B

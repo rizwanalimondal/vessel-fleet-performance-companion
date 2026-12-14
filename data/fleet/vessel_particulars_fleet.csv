@@ -1,0 +1,10 @@
+vessel,prefix,imo_fictional,ship_type,sister_of,dwt,gt,teu,lbp_m,beam_m,design_draft_m,ballast_draft_m,l_bwl_m,mcr_kw,rpm_at_mcr,propeller_pitch_m,transverse_area_laden_m2,transverse_area_ballast_m2,propulsive_eff,shaft_power_meter,report_format,in_management_from
+Shearwater,MV,9900046,Bulk carrier,Cormorant,81800,43200,,225.0,32.26,14.43,7.6,70.0,11500,98.0,5.95,560,880,0.7,yes,portal_csv,2023-01-01
+Gannet,MV,9900058,Bulk carrier,Cormorant,81800,43200,,225.0,32.26,14.43,7.6,70.0,11500,98.0,5.95,560,880,0.7,yes,excel_monthly,2023-01-01
+Skua,MT,9900060,Oil tanker,Petrel,49900,29800,,176.0,32.2,13.3,7.2,60.0,8700,107.0,5.25,520,780,0.7,no,email,2023-01-01
+Tern,MT,9900072,Oil tanker,Petrel,49900,29800,,176.0,32.2,13.3,7.2,60.0,8700,107.0,5.25,520,780,0.7,no,excel_monthly,2023-01-01
+Kittiwake,MV,9900084,Container ship,Fulmar,52300,41000,4250.0,247.0,32.25,12.5,9.6,85.0,36000,104.0,7.7,1050,1100,0.68,yes,agent_csv,2023-01-01
+Puffin,MV,9900096,Bulk carrier,,58200,32800,,190.0,32.26,12.8,6.8,62.0,8500,105.0,5.3,480,760,0.7,no,email,2023-01-01
+Albatross,MT,9900103,Oil tanker,,115400,62100,,239.0,44.0,15.0,8.4,75.0,15000,95.0,6.8,900,1300,0.69,yes,json_api,2023-01-01
+Guillemot,MV,9900115,Container ship,,22900,17300,1700.0,160.0,27.3,9.5,7.0,70.0,13000,110.0,5.6,650,700,0.67,no,portal_csv,2023-01-01
+Razorbill,MV,9900127,Bulk carrier,,63500,35900,,196.0,32.26,13.3,7.0,64.0,8600,103.0,5.4,500,790,0.7,yes,fixed_width,2025-07-01

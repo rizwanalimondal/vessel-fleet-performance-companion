@@ -1,0 +1,22 @@
+UNDERWATER INSPECTION REPORT INSP-017
+
+Vessel: MT Tern   IMO 9900072
+Location: Singapore   Date: 07 November 2023
+Contractor: Synthetic Diving Services (course data)
+
+Visibility on the day was moderate, 3 to 4 m.
+
+Vertical sides: light macrofouling, isolated patches, weed, estimated 14 per cent coverage.
+Boot-top: medium macrofouling, multiple patches, weed, estimated 22 per cent coverage.
+Flat bottom: light macrofouling, isolated patches, barnacles, estimated 9 per cent coverage.
+Bilge keels and turn of bilge: light macrofouling, isolated patches, green weed and small barnacles, estimated 2 per cent coverage.
+Rudder: medium macrofouling, multiple patches, barnacles and tubeworms, estimated 31 per cent coverage.
+Propeller: light macrofouling, isolated patches, tubeworms, estimated 9 per cent coverage. Surface roughness Rubert C.
+Sea chest gratings: medium macrofouling, multiple patches, tubeworms, estimated 29 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Inspection only. No cleaning carried out.
+
+Signed for the contractor

@@ -1,0 +1,2 @@
+report_id,column,reported_value,corrected_value,source,corrected_by,corrected_on
+PUF00404,me_foc_mt,1.95,19.52,data/truth/fleet/injected_errors.csv,analyst,2026-12-08

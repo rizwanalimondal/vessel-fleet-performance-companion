@@ -7,18 +7,18 @@ authors:
     given-names: Rizwan Ali
     email: rizwanalimondal@gmail.com
     orcid: "https://orcid.org/0009-0007-1510-8267"
-version: 1.0.2
-date-released: 2026-12-01
+version: 2.0.0
+date-released: 2026-12-14
 doi: 10.5281/zenodo.24667107
 repository-code: "https://github.com/rizwanalimondal/vessel-fleet-performance-companion"
 license:
   - MIT
   - CC-BY-4.0
 abstract: >-
-  A synthetic three-ship fleet (Kamsarmax bulk carrier, MR product tanker,
-  4,250 TEU container ship), January 2023 to June 2026, with noon reports in
-  three source formats, high-frequency logger data, bunker and maintenance
-  records, and published ground truth for hull condition, sensor bias and
+  A synthetic fleet of twelve ships (bulk carriers, product and crude tankers,
+  container ships), January 2023 to June 2026, with noon reports in
+  seven source formats, a hindcast feed, high-frequency logger data,
+  inspection reports, bunker and maintenance records, and published ground truth for hull condition, sensor bias and
   planted reporting errors. Python scripts reproduce every figure and quoted
   value of the companion book and check its worked examples.
 keywords:

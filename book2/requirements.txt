@@ -1,0 +1,13 @@
+pandas==3.1.2
+numpy==2.5.5; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
+duckdb==2.0.1
+sqlalchemy==2.1.10
+statsmodels==0.15.0
+scipy==1.18.1; python_version >= "3.12"
+scipy==1.17.1; python_version < "3.12"
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl==3.1.5
+pytest==9.2.0

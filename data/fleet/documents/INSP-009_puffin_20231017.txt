@@ -1,0 +1,22 @@
+DRY-DOCK HULL CONDITION SURVEY INSP-009
+
+Vessel: MV Puffin   IMO 9900096
+Location: Bilbao   Date: 17 October 2023
+Contractor: Synthetic Diving Services (course data)
+Surveyed in dry dock before blasting, by the coating manufacturer's representative.
+Visibility on the day was good, about 6 m.
+
+Vertical sides: light macrofouling, isolated patches, barnacles and tubeworms, estimated 13 per cent coverage.
+Boot-top: medium macrofouling, multiple patches, weed, estimated 29 per cent coverage.
+Flat bottom: light macrofouling, isolated patches, green weed and small barnacles, estimated 6 per cent coverage.
+Bilge keels and turn of bilge: medium macrofouling, multiple patches, barnacles, estimated 22 per cent coverage.
+Rudder: medium macrofouling, multiple patches, barnacles, estimated 40 per cent coverage.
+Propeller: medium macrofouling, multiple patches, weed, estimated 34 per cent coverage. Surface roughness Rubert C.
+Sea chest gratings: heavy macrofouling, large patches, tubeworms, estimated 50 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Hull blasted and recoated after the survey.
+
+Signed for the contractor

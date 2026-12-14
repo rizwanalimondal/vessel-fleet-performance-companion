@@ -10,7 +10,7 @@ import pandas as pd
 
 KN = 0.514444
 RHO_AIR, RHO_SW, G = 1.225, 1025.0, 9.81
-CF = {"VLSFO": 3.151, "HFO": 3.114, "LFO": 3.151, "MGO": 3.206, "MDO": 3.206, "LNG": 2.750, "METHANOL": 1.375}
+CF = {"VLSFO": 3.114, "HFO": 3.114, "LFO": 3.151, "MGO": 3.206, "MDO": 3.206, "LNG": 2.750, "METHANOL": 1.375}
 Z_FACTOR = {2023: 5.0, 2024: 7.0, 2025: 9.0, 2026: 11.0, 2027: 13.625, 2028: 16.25, 2029: 18.875, 2030: 21.5}
 CII_PARAMS = {
     "Bulk carrier": dict(a=4745, c=0.622, d=(0.86, 0.94, 1.06, 1.18)),
@@ -73,9 +73,37 @@ def qa_flags(df):
 
 
 def clean_noon(df=None):
+    """Reports that pass every quality rule. For performance analysis, not for totals."""
     df = load_noon() if df is None else df.copy()
     f = qa_flags(df)
     return df[~f.any(axis=1)].copy()
+
+
+def totals_noon(df=None):
+    """Reports for annual totals of fuel, CO2 and distance (CII, MRV, ETS, FuelEU).
+
+    A report removed by clean_noon takes its fuel and distance with it, so totals built on
+    clean_noon fall short by several per cent. Here only duplicates are removed, and fuel and
+    distance figures that the range rules show to be decimal slips are scaled by the power of ten
+    that restores the ship's usual rate. A missing main-engine figure on a day at sea is estimated
+    from the ship's median hourly consumption. Every other report is kept, whatever its other flags.
+    """
+    df = load_noon() if df is None else df.copy()
+    f = qa_flags(df)
+    d = df[~f.duplicate].copy()
+    g = f.loc[d.index]
+    hours = d.steaming_hours.replace(0, np.nan)
+    rate = d.me_foc_mt / hours
+    sea = d.report_type.eq("NOON")
+    med = d.vessel.map(rate[sea].groupby(d.vessel[sea]).median())
+    k = d.me_foc_mt.isna() & (d.steaming_hours > 0)
+    d.loc[k, "me_foc_mt"] = med[k] * d.steaming_hours[k]
+    k = g.foc_range
+    d.loc[k, "me_foc_mt"] = d.loc[k, "me_foc_mt"] * 10.0 ** np.round(np.log10(med[k] / rate[k]))
+    k = g.sog_vs_distance
+    calc = d.distance_og_nm / hours
+    d.loc[k, "distance_og_nm"] = d.loc[k, "distance_og_nm"] * 10.0 ** np.round(np.log10(d.speed_og_kn[k] / calc[k]))
+    return d
 
 
 def ref_fit():

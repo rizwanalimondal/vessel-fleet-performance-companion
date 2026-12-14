@@ -1,0 +1,22 @@
+DRY-DOCK HULL CONDITION SURVEY INSP-002
+
+Vessel: MT Albatross   IMO 9900103
+Location: Corpus Christi   Date: 19 April 2025
+Contractor: Synthetic Diving Services (course data)
+Surveyed in dry dock before blasting, by the coating manufacturer's representative.
+Visibility on the day was moderate, 3 to 4 m.
+
+Vertical sides: heavy macrofouling, large patches, tubeworms, estimated 93 per cent coverage.
+Boot-top: heavy macrofouling, large patches, weed, estimated 93 per cent coverage.
+Flat bottom: heavy macrofouling, large patches, green weed and small barnacles, estimated 73 per cent coverage.
+Bilge keels and turn of bilge: heavy macrofouling, large patches, weed, estimated 63 per cent coverage.
+Rudder: heavy macrofouling, large patches, weed, estimated 79 per cent coverage.
+Propeller: heavy macrofouling, large patches, tubeworms, estimated 42 per cent coverage. Surface roughness Rubert C.
+Sea chest gratings: heavy macrofouling, large patches, tubeworms, estimated 62 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Hull blasted and recoated after the survey.
+
+Signed for the contractor

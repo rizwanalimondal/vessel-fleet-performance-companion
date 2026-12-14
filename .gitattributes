@@ -2,3 +2,8 @@
 *.csv -text
 *.json -text
 *.png binary
+*.txt -text
+*.mbox -text
+*.sha256 -text
+*.xlsx binary
+*.parquet binary

@@ -431,7 +431,7 @@
    "v_opt": 9.73,
    "days": 24.4,
    "fuel_t": 333,
-   "cost": 622867
+   "cost": 622334
   },
   {
    "price": 800,
@@ -447,7 +447,7 @@
    "v_opt": 8.94,
    "days": 26.6,
    "fuel_t": 291,
-   "cost": 697369
+   "cost": 696904
   }
  ],
  "c7_bf_exact": 69,
@@ -599,100 +599,100 @@
   {
    "vessel": "Cormorant",
    "year": 2023,
-   "fuel_t": 8342.13,
-   "co2_t": 26319.114,
-   "distance_nm": 83726.5,
-   "aer": 3.843,
+   "fuel_t": 8595.745,
+   "co2_t": 26827.369,
+   "distance_nm": 86369.9,
+   "aer": 3.797,
    "required": 3.965,
-   "ratio": 0.969,
+   "ratio": 0.958,
    "rating": "C"
   },
   {
    "vessel": "Cormorant",
    "year": 2024,
-   "fuel_t": 8293.72,
-   "co2_t": 26160.177,
-   "distance_nm": 80175.4,
-   "aer": 3.989,
+   "fuel_t": 8590.71,
+   "co2_t": 26798.867,
+   "distance_nm": 83130.5,
+   "aer": 3.941,
    "required": 3.881,
-   "ratio": 1.028,
+   "ratio": 1.015,
    "rating": "C"
   },
   {
    "vessel": "Cormorant",
    "year": 2025,
-   "fuel_t": 7749.88,
-   "co2_t": 24445.868,
-   "distance_nm": 76493.8,
-   "aer": 3.907,
+   "fuel_t": 8087.97,
+   "co2_t": 25229.422,
+   "distance_nm": 80030.3,
+   "aer": 3.854,
    "required": 3.798,
-   "ratio": 1.029,
+   "ratio": 1.015,
    "rating": "C"
   },
   {
    "vessel": "Fulmar",
    "year": 2023,
-   "fuel_t": 13569.6,
-   "co2_t": 42857.937,
-   "distance_nm": 87035.3,
-   "aer": 9.415,
+   "fuel_t": 14658.55,
+   "co2_t": 45814.21,
+   "distance_nm": 94051.4,
+   "aer": 9.314,
    "required": 9.288,
-   "ratio": 1.014,
+   "ratio": 1.003,
    "rating": "C"
   },
   {
    "vessel": "Fulmar",
    "year": 2024,
-   "fuel_t": 13369.07,
-   "co2_t": 42219.573,
-   "distance_nm": 86092.7,
-   "aer": 9.377,
+   "fuel_t": 14619.29,
+   "co2_t": 45691.145,
+   "distance_nm": 94442.9,
+   "aer": 9.25,
    "required": 9.092,
-   "ratio": 1.031,
+   "ratio": 1.017,
    "rating": "C"
   },
   {
    "vessel": "Fulmar",
    "year": 2025,
-   "fuel_t": 14553.28,
-   "co2_t": 45955.811,
-   "distance_nm": 90949.7,
-   "aer": 9.661,
+   "fuel_t": 14991.14,
+   "co2_t": 46852.986,
+   "distance_nm": 93829.1,
+   "aer": 9.548,
    "required": 8.897,
-   "ratio": 1.086,
+   "ratio": 1.073,
    "rating": "D"
   },
   {
    "vessel": "Petrel",
    "year": 2023,
-   "fuel_t": 6732.36,
-   "co2_t": 21271.323,
-   "distance_nm": 74523.6,
-   "aer": 5.72,
+   "fuel_t": 7423.23,
+   "co2_t": 23216.934,
+   "distance_nm": 82789.5,
+   "aer": 5.62,
    "required": 6.789,
-   "ratio": 0.843,
+   "ratio": 0.828,
    "rating": "B"
   },
   {
    "vessel": "Petrel",
    "year": 2024,
-   "fuel_t": 7279.67,
-   "co2_t": 22998.463,
-   "distance_nm": 78417.4,
-   "aer": 5.877,
+   "fuel_t": 7655.67,
+   "co2_t": 23942.775,
+   "distance_nm": 82946.7,
+   "aer": 5.785,
    "required": 6.646,
-   "ratio": 0.884,
+   "ratio": 0.87,
    "rating": "B"
   },
   {
    "vessel": "Petrel",
    "year": 2025,
-   "fuel_t": 7297.54,
-   "co2_t": 23045.386,
-   "distance_nm": 77594.7,
-   "aer": 5.952,
+   "fuel_t": 7763.6,
+   "co2_t": 24263.163,
+   "distance_nm": 82874.3,
+   "aer": 5.867,
    "required": 6.503,
-   "ratio": 0.915,
+   "ratio": 0.902,
    "rating": "B"
   }
  ],
@@ -700,80 +700,80 @@
   {
    "year": 2023,
    "required": 3.965,
-   "ratio": 0.985,
+   "ratio": 0.972,
    "rating": "C"
   },
   {
    "year": 2024,
    "required": 3.881,
-   "ratio": 1.007,
+   "ratio": 0.993,
    "rating": "C"
   },
   {
    "year": 2025,
    "required": 3.798,
-   "ratio": 1.029,
+   "ratio": 1.015,
    "rating": "C"
   },
   {
    "year": 2026,
    "required": 3.714,
-   "ratio": 1.052,
+   "ratio": 1.038,
    "rating": "C"
   },
   {
    "year": 2027,
    "required": 3.605,
-   "ratio": 1.084,
+   "ratio": 1.069,
    "rating": "D"
   },
   {
    "year": 2028,
    "required": 3.495,
-   "ratio": 1.118,
+   "ratio": 1.103,
    "rating": "D"
   },
   {
    "year": 2029,
    "required": 3.386,
-   "ratio": 1.154,
+   "ratio": 1.138,
    "rating": "D"
   },
   {
    "year": 2030,
    "required": 3.276,
-   "ratio": 1.192,
-   "rating": "E"
+   "ratio": 1.176,
+   "rating": "D"
   }
  ],
- "c8_cii_cut_2030": 11.1,
+ "c8_cii_cut_2030": 9.9,
  "c8_three": [
   {
    "vessel": "Cormorant",
-   "co2_scope_t": 5023,
-   "ets_2025_eur": 281292,
-   "ets_100_eur": 401845,
-   "ghgie": 91.46,
-   "cb_t": -139,
-   "fueleu_pen_eur": 89173
+   "co2_scope_t": 5276,
+   "ets_2025_eur": 295480,
+   "ets_100_eur": 422114,
+   "ghgie": 91.47,
+   "cb_t": -149,
+   "fueleu_pen_eur": 95068
   },
   {
    "vessel": "Fulmar",
-   "co2_scope_t": 12565,
-   "ets_2025_eur": 703658,
-   "ets_100_eur": 1005226,
+   "co2_scope_t": 12787,
+   "ets_2025_eur": 716092,
+   "ets_100_eur": 1022988,
    "ghgie": 91.23,
-   "cb_t": -312,
-   "fueleu_pen_eur": 200417
+   "cb_t": -320,
+   "fueleu_pen_eur": 205175
   },
   {
    "vessel": "Petrel",
-   "co2_scope_t": 8744,
-   "ets_2025_eur": 489686,
-   "ets_100_eur": 699551,
+   "co2_scope_t": 9272,
+   "ets_2025_eur": 519242,
+   "ets_100_eur": 741774,
    "ghgie": 91.44,
-   "cb_t": -240,
-   "fueleu_pen_eur": 153438
+   "cb_t": -258,
+   "fueleu_pen_eur": 165032
   }
  ],
  "c8_eexi_vmax_100": 13.22,

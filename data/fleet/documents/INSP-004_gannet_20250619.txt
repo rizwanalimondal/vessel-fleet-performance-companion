@@ -1,0 +1,22 @@
+UNDERWATER INSPECTION REPORT INSP-004
+
+Vessel: MV Gannet   IMO 9900058
+Location: Qingdao   Date: 19 June 2025
+Contractor: Synthetic Diving Services (course data)
+
+Visibility on the day was good, about 6 m.
+
+Vertical sides: slime only (microfouling) over about 98 per cent of the area; no hard growth seen.
+Boot-top: medium macrofouling, multiple patches, tubeworms, estimated 35 per cent coverage.
+Flat bottom: slime only (microfouling) over about 89 per cent of the area; no hard growth seen.
+Bilge keels and turn of bilge: light macrofouling, isolated patches, weed, estimated 8 per cent coverage.
+Rudder: light macrofouling, isolated patches, green weed and small barnacles, estimated 11 per cent coverage.
+Propeller: light macrofouling, isolated patches, weed, estimated 3 per cent coverage. Surface roughness Rubert E.
+Sea chest gratings: medium macrofouling, multiple patches, tubeworms, estimated 17 per cent coverage.
+
+Fouling ratings follow the scale of IMO resolution MEPC.378(80): 0 no fouling, 1 microfouling,
+2 light (1 to 15 per cent macrofouling cover), 3 medium (16 to 40) and 4 heavy (41 to 100).
+
+Inspection only. No cleaning carried out.
+
+Signed for the contractor

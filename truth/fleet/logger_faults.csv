@@ -1,0 +1,7 @@
+kind,start,end,detail
+clock_drift,2025-07-01,2026-06-30,"gains 1.8 s per day, reset monthly; reset missed on 2026-02-01 and 2026-03-01"
+gap,2025-09-14 03:00,2025-09-16 21:00,"logger off line, no records"
+gap,2026-01-08 10:00,2026-01-08 16:35,"logger off line, no records"
+gap,2026-04-22 00:00,2026-04-27 00:00,"logger off line, no records"
+frozen_sensor,2025-11-03 06:00:00,2025-11-05 14:00:00,stw_kn holds its last value
+dropouts,,,300 isolated missing shaft power samples

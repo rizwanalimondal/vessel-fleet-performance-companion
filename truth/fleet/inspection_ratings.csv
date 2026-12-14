@@ -1,0 +1,127 @@
+document,vessel,date,event,area,fouling_rating,coverage_pct
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,vertical sides,2,13
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,boot-top,3,16
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,flat bottom,2,13
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,bilge keels and turn of bilge,3,24
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,rudder,3,29
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,propeller,3,38
+INSP-001,Albatross,2024-03-05,UW_INSPECTION,sea chest gratings,3,36
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,vertical sides,4,93
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,boot-top,4,93
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,flat bottom,4,73
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,bilge keels and turn of bilge,4,63
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,rudder,4,79
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,propeller,4,42
+INSP-002,Albatross,2025-04-19,DRYDOCK_RECOAT,sea chest gratings,4,62
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,vertical sides,2,6
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,boot-top,3,31
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,flat bottom,2,6
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,bilge keels and turn of bilge,3,37
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,rudder,3,33
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,propeller,2,7
+INSP-003,Gannet,2024-05-03,DRYDOCK_RECOAT,sea chest gratings,3,35
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,vertical sides,1,98
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,boot-top,3,35
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,flat bottom,1,89
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,bilge keels and turn of bilge,2,8
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,rudder,2,11
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,propeller,2,3
+INSP-004,Gannet,2025-06-19,UW_INSPECTION,sea chest gratings,3,17
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,vertical sides,2,1
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,boot-top,3,30
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,flat bottom,2,1
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,bilge keels and turn of bilge,3,16
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,rudder,2,6
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,propeller,2,11
+INSP-005,Gannet,2025-10-05,UW_HULL_CLEAN,sea chest gratings,3,25
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,vertical sides,3,17
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,boot-top,2,13
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,flat bottom,2,14
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,bilge keels and turn of bilge,3,29
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,rudder,3,19
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,propeller,2,4
+INSP-006,Guillemot,2024-04-03,UW_HULL_CLEAN,sea chest gratings,3,17
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,vertical sides,1,50
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,boot-top,2,11
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,flat bottom,1,96
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,bilge keels and turn of bilge,1,40
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,rudder,2,3
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,propeller,1,64
+INSP-007,Kittiwake,2023-08-03,UW_HULL_CLEAN,sea chest gratings,2,2
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,vertical sides,3,20
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,boot-top,4,68
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,flat bottom,3,19
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,bilge keels and turn of bilge,4,54
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,rudder,4,77
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,propeller,4,71
+INSP-008,Kittiwake,2025-08-05,DRYDOCK_RECOAT,sea chest gratings,4,52
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,vertical sides,2,13
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,boot-top,3,29
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,flat bottom,2,6
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,bilge keels and turn of bilge,3,22
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,rudder,3,40
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,propeller,3,34
+INSP-009,Puffin,2023-10-17,DRYDOCK_RECOAT,sea chest gratings,4,50
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,vertical sides,3,30
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,boot-top,3,21
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,flat bottom,2,3
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,bilge keels and turn of bilge,2,13
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,rudder,3,30
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,propeller,2,4
+INSP-010,Puffin,2025-04-06,UW_HULL_CLEAN,sea chest gratings,3,39
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,vertical sides,4,89
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,boot-top,4,56
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,flat bottom,4,91
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,bilge keels and turn of bilge,4,42
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,rudder,4,61
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,propeller,4,71
+INSP-011,Razorbill,2025-08-07,UW_INSPECTION,sea chest gratings,4,90
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,vertical sides,3,17
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,boot-top,4,51
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,flat bottom,3,21
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,bilge keels and turn of bilge,4,74
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,rudder,4,43
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,propeller,3,23
+INSP-012,Shearwater,2024-03-19,UW_HULL_CLEAN,sea chest gratings,4,45
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,vertical sides,3,27
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,boot-top,4,90
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,flat bottom,3,19
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,bilge keels and turn of bilge,4,52
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,rudder,4,92
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,propeller,4,56
+INSP-013,Shearwater,2025-04-02,DRYDOCK_RECOAT,sea chest gratings,4,95
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,vertical sides,1,56
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,boot-top,2,11
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,flat bottom,1,56
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,bilge keels and turn of bilge,1,97
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,rudder,1,56
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,propeller,1,61
+INSP-014,Shearwater,2025-11-10,UW_INSPECTION,sea chest gratings,2,2
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,vertical sides,1,72
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,boot-top,3,27
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,flat bottom,2,6
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,bilge keels and turn of bilge,2,11
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,rudder,3,26
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,propeller,2,7
+INSP-015,Skua,2023-09-04,UW_HULL_CLEAN,sea chest gratings,3,17
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,vertical sides,3,27
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,boot-top,4,72
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,flat bottom,3,32
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,bilge keels and turn of bilge,3,24
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,rudder,3,39
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,propeller,4,84
+INSP-016,Skua,2025-01-26,DRYDOCK_RECOAT,sea chest gratings,4,84
+INSP-017,Tern,2023-11-07,UW_INSPECTION,vertical sides,2,14
+INSP-017,Tern,2023-11-07,UW_INSPECTION,boot-top,3,22
+INSP-017,Tern,2023-11-07,UW_INSPECTION,flat bottom,2,9
+INSP-017,Tern,2023-11-07,UW_INSPECTION,bilge keels and turn of bilge,2,2
+INSP-017,Tern,2023-11-07,UW_INSPECTION,rudder,3,31
+INSP-017,Tern,2023-11-07,UW_INSPECTION,propeller,2,9
+INSP-017,Tern,2023-11-07,UW_INSPECTION,sea chest gratings,3,29
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,vertical sides,4,42
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,boot-top,4,41
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,flat bottom,4,73
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,bilge keels and turn of bilge,4,69
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,rudder,4,75
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,propeller,4,51
+INSP-018,Tern,2025-05-06,UW_HULL_CLEAN,sea chest gratings,4,78

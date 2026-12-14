@@ -1,0 +1,4 @@
+ship_type,capacity,a,c,d1,d2,d3,d4,source
+Bulk carrier,dwt,4745,0.622,0.86,0.94,1.06,1.18,"MEPC.353(78) Table 1 (below 279,000 dwt); MEPC.354(78) Table 1"
+Oil tanker,dwt,5247,0.610,0.82,0.93,1.08,1.28,"MEPC.353(78) Table 1; MEPC.354(78) Table 1"
+Container ship,dwt,1984,0.489,0.83,0.94,1.07,1.19,"MEPC.353(78) Table 1; MEPC.354(78) Table 1"
