@@ -32,5 +32,6 @@ jobs:
       - name: The fleet extension rebuilds byte for byte
         run: |
           python tools/generate_fleet.py --out /tmp/rebuild2
-          for f in $(find data/fleet truth/fleet -type f ! -name '*.xlsx'); do cmp "$f" "/tmp/rebuild2/$f"; done
+          for f in $(find data/fleet truth/fleet -type f ! -name '*.xlsx' ! -name '*.parquet'); do cmp "$f" "/tmp/rebuild2/$f"; done
+          python -c "import pandas as pd, glob; [pd.testing.assert_frame_equal(pd.read_parquet(f), pd.read_parquet('/tmp/rebuild2/' + f)) for f in glob.glob('data/fleet/**/*.parquet', recursive=True)]"
           python -c "import pandas as pd, glob; [pd.testing.assert_frame_equal(pd.read_excel(f, sheet_name=None)[s], pd.read_excel('/tmp/rebuild2/' + f, sheet_name=None)[s]) for f in glob.glob('data/fleet/raw/excel/*.xlsx') for s in pd.read_excel(f, sheet_name=None)]"

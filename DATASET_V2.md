@@ -99,4 +99,4 @@ The hull resistance factor `F` is the ratio of the power the hull needed to the 
 python tools/generate_fleet.py --out ../rebuild
 ```
 
-writes `data/fleet/` and `truth/fleet/` from the fixed seed 20260. CSV, JSON, text, mbox and Parquet files rebuild byte for byte on Python 3.10 to 3.14 with pandas 2.3 or 3.1; the Excel workbooks rebuild with identical content (their internal timestamps differ). `tools/parse_raw.py` holds reference readers for the raw formats, and the tests check that they reproduce `noon_reports_fleet.csv` exactly.
+writes `data/fleet/` and `truth/fleet/` from the fixed seed 20260. CSV, JSON, text and mbox files rebuild byte for byte on Python 3.10 to 3.14 with pandas 2.3 or 3.1; the Parquet file and the Excel workbooks rebuild with identical content (the Parquet metadata records the versions of pandas and pyarrow that wrote it, and the workbooks carry internal timestamps). `tools/parse_raw.py` holds reference readers for the raw formats, and the tests check that they reproduce `noon_reports_fleet.csv` exactly.

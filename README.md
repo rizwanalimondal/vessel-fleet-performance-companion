@@ -79,7 +79,7 @@ What is new in the data:
 
 `data/fleet/noon_reports_fleet.csv` holds the reports of eight ships in one layout, exactly as the reference readers in `tools/parse_raw.py` produce them from the raw files. MV Razorbill is left out on purpose: bringing a new ship into the pipeline is the capstone exercise of the companion volume.
 
-`tools/generate_fleet.py` rebuilds `data/fleet/` and `truth/fleet/` from a fixed seed (20260). The CSV, JSON, text, mbox and Parquet files rebuild byte for byte; the Excel workbooks rebuild with identical content. `python -m pytest tests` confirms that the version 1 files are unchanged and that the raw files and the harmonised file agree.
+`tools/generate_fleet.py` rebuilds `data/fleet/` and `truth/fleet/` from a fixed seed (20260). The CSV, JSON, text and mbox files rebuild byte for byte; the Parquet file and the Excel workbooks rebuild with identical content. `python -m pytest tests` confirms that the version 1 files are unchanged and that the raw files and the harmonised file agree.
 
 ## Planted faults
 
